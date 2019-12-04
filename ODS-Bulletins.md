@@ -1,3 +1,34 @@
+## Issue #3
+
+Hello,
+
+it's me again with the third instalment of the ODS bulletin. We are getting close to ODS version 2, so a huge amount of work as happened in the last two weeks!
+
+**What happened lately?**
+
+_Rundeck Removal_
+
+The pull requests to remove Rundeck from OpenDevstack have been merged, which means that master does not include Rundeck any longer. Project provisioning and quickstarter creation happens via Jenkins now! This should be a huge win.
+
+_Project specific technical user (cd_user)_
+
+To ensure that initiatives are really separated technically, ODS 2 will introduce one "cd_user" per project. Previously, there was one global user which caused a variety of problems. Unfortunately, having a distinct user has the downside of making project creation more cumbersome as the technical user will have to be created in a separate process ahead of time, and its credentials will have to be updated in the OpenShift secret once the project has been created. Please see https://github.com/opendevstack/ods-quickstarters/issues/57 with a history of the design decisions and a link to the relevant pull requests. There is one final PR (https://github.com/opendevstack/ods-provisioning-app/pull/297) missing before this change can go live - but we are close, and this change will really be worth it!
+
+_Quickstarter specifc memory quotas_
+
+In order to achieve lower memory usage in the OpenShift cluster, each quickstarter now defines its own memory quotas, see https://github.com/opendevstack/ods-quickstarters/issues/12. Changes like this are much easier to implement now in the new quickstarter structure and I am looking forward to more improvements like this!
+
+
+**Noteworthy issues and pull requests**
+
+- Introducing a configuration for ODS GitRef/ImageTag in https://github.com/opendevstack/ods-quickstarters/issues/41, making it less cumbersome to release versions and reference versions.
+- Removal of shared-images: as the auth proxy is not needed anymore (https://github.com/opendevstack/ods-core/issues/215) and all other shared images are dependencies of Airflow, those images are transferred to the quickstarters in https://github.com/opendevstack/ods-quickstarters/pull/63
+- SonarQube has been updated to 7.9 in https://github.com/opendevstack/ods-core/issues/249, and now downloads the plugins on the fly during image build time, removing the need to store the plugin JARs in the repository
+- A few Snyk integration fixes are in https://github.com/opendevstack/ods-jenkins-shared-library/issues/156 and https://github.com/opendevstack/ods-quickstarters/issues/67
+
+
+Thank you to everyone who contributed to the PRs mentioned above but also on all the other issues (see https://github.com/orgs/opendevstack/projects/6 for a full list) to get ODS 2 out the door!
+
 ## Issue #2
 
 Hi OpenDevStack folks,
