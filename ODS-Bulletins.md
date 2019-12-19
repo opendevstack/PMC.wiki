@@ -12,7 +12,7 @@ All closed issues are referenced in https://github.com/orgs/opendevstack/project
 
 _CPU quotas_
 
-A bit late to the game, but https://github.com/opendevstack/ods-quickstarters/issues/74 still made it into ODS 2.0. Now every quickstarter has CPU quotas configured!
+A bit late to the game, but https://github.com/opendevstack/ods-quickstarters/issues/74 still made it into ODS 2.0. Now every quickstarter has CPU requests and limits configured!
 
 _Testing setup for ODS core_
 
