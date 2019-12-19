@@ -8,7 +8,7 @@ welcome again to the ODS bulletin. It's time to celebrate as ODS version 2.0 has
 
 _ODS 2.0 release and beyond_
 
-All closed issues are referenced in https://github.com/orgs/opendevstack/projects/6. Also, each repository has an updated `CHANGELOG.md` where you can read up on all changes. The update guide for administrators (https://github.com/opendevstack/opendevstack.github.io/blob/master/docs/modules/ROOT/pages/update-guide.adoc) has been updated, and the user update guide is in the process of being written (using information collected in https://github.com/opendevstack/ods-documentation/issues/23). The next planned ODS release will be 3.0, targeted May 2020. There have been already many ideas what to do next and we will plan things in more detail in January. Stay tuned!
+All closed issues are referenced in https://github.com/orgs/opendevstack/projects/6. Also, each repository has an updated `CHANGELOG.md` where you can read up on all changes. The update guide for administrators (https://github.com/opendevstack/opendevstack.github.io/blob/master/docs/modules/ROOT/pages/update-guide.adoc) has been updated too, while a new user update guide is in the process of being written (using information collected in https://github.com/opendevstack/ods-documentation/issues/23). The next planned ODS release will be 3.0, targeted May 2020. There have been already many ideas what to do next and we will plan things in more detail in January. Stay tuned!
 
 _CPU quotas_
 
