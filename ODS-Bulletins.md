@@ -16,7 +16,7 @@ A bit late to the game, but https://github.com/opendevstack/ods-quickstarters/is
 
 _Testing setup for ODS core_
 
-There's an exciting pull request (https://github.com/opendevstack/ods-core/pull/342) that adds testing of project creation on Travis. Testing all pieces can be quite hard and there is still a long way to go, but it's a great start.
+There's an exciting pull request (https://github.com/opendevstack/ods-core/pull/342) that adds testing of project creation on Travis. Testing all pieces can be quite hard and there is still a long way to go, but it's a great start. Check it out!
 
 **Noteworthy issues and pull requests**
 
