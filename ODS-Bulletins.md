@@ -2,7 +2,7 @@
 
 Hello,
 
-welcome again to the ODS bulletin! It's time to celebrate as ODS version 2.0 has been released last Friday! Yay! Thanks again to all contributors - great work!
+welcome again to the ODS bulletin. It's time to celebrate as ODS version 2.0 has been released last Friday! Yay! Thanks again to all contributors - great work!
 
 **What happened lately?**
 
@@ -20,6 +20,9 @@ There's an exciting pull request (https://github.com/opendevstack/ods-core/pull/
 - OAuth for Nexus and SonarQube did not make the ODS 2.0 cut, but the PRs are up now: https://github.com/opendevstack/ods-core/pull/320 and https://github.com/opendevstack/ods-core/pull/328.
 - A suggestion to add health checks into each quickstarter to get zero-downtime deployments out-of-the-box: https://github.com/opendevstack/ods-quickstarters/issues/11
 - An attempt to restrict rights within Nexus per project: https://github.com/opendevstack/ods-core/pull/313
+
+And that's a wrap - Merry Christmas to everyone and see you again in the new year!
+Michael
 
 
 ## Issue #3
