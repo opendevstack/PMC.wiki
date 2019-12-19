@@ -7,12 +7,15 @@ welcome again to the ODS bulletin. It's time to celebrate as ODS version 2.0 has
 **What happened lately?**
 
 _ODS 2.0 release and beyond_
+
 All closed issues are referenced in https://github.com/orgs/opendevstack/projects/6. Also, each repository has an updated `CHANGELOG.md` where you can read up on all changes. The update guide for administrators (https://github.com/opendevstack/opendevstack.github.io/blob/master/docs/modules/ROOT/pages/update-guide.adoc) has been updated, and the user update guide is in the process of being written (using information collected in https://github.com/opendevstack/ods-documentation/issues/23). The next planned ODS release will be 3.0, targeted May 2020. There have been already many ideas what to do next and we will plan things in more detail in January. Stay tuned!
 
 _CPU quotas_
+
 A bit late to the game, but https://github.com/opendevstack/ods-quickstarters/issues/74 still made it into ODS 2.0. Now every quickstarter has CPU quotas configured!
 
 _Testing setup for ODS core_
+
 There's an exciting pull request (https://github.com/opendevstack/ods-core/pull/342) that adds testing of project creation on Travis. Testing all pieces can be quite hard and there is still a long way to go, but it's a great start.
 
 **Noteworthy issues and pull requests**
