@@ -24,8 +24,9 @@ There's an exciting pull request (https://github.com/opendevstack/ods-core/pull/
 - A suggestion to add health checks into each quickstarter to get zero-downtime deployments out-of-the-box: https://github.com/opendevstack/ods-quickstarters/issues/11
 - An attempt to restrict rights within Nexus per project: https://github.com/opendevstack/ods-core/pull/313
 
-And that's a wrap - Merry Christmas to everyone and see you again in the new year!
-Michael
+And that's a wrap for this year.
+
+Merry Christmas to everyone and see you again in 2020!
 
 
 ## Issue #3
