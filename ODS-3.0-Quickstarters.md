@@ -1,0 +1,32 @@
+# Quickstarter ownership and quality improvements
+
+Every quickstarter should have at least one maintainer. There could be more maintainers, and maintainers might rotate for every ODS release cylce (half-year). A maintainer should:
+
+* ensure that used dependencies are up-to-date
+* ensure that all features (e.g. SonarQube) work out-of-the-box
+* ensure that Nexus is configured correctly as a proxy if applicable
+* ensure completeness of documentation
+* keep an eye on issues on GitHub related to the quickstarter, and answer questions as much as possible
+
+**Being an owner does not mean that you need to provide support to users! Users needing help need to ask on GitHub and/or within BI platforms**
+
+Having no maintainer for a quickstarter means that this quickstarter is not suitable to be shipped with ODS. As a consequence, that quickstarter should not be part of `ods-quickstarters` going forward, and will have to be moved to some other repository which users of ODS may still use in their installation, but at their own risk.
+
+# Owners
+
+* airflow-cluster: @hugowschneider @gerardcl
+* be-golang-plain: @michaelsauter, @henrjk
+* be-java-springboot: @stitakis
+* be-python-flask: @buegelbeatz, @henrjk
+* be-scala-akka: discontinued, will be replaced with be-scala-play (owned by @oalyman)
+* be-typescript-express:
+* docker-plain: does not need a specific owner
+* ds-jupyter-notebook: @hugowschneider @gerardcl
+* ds-ml-service: @sklingel @hugowschneider @gerardcl
+* ds-rshiny:
+* e2e-cypress: @herrkoch
+* fe-angular: @cschweikert
+* fe-ionic: @rianet, @bljubisic
+* fe-react:
+* fe-vue:
+* release-manager: @metmajer
