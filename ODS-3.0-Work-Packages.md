@@ -1,6 +1,6 @@
 Release timeline: May 2020. Theme: Quality
 
-# Work Packages for OpenDevStack 3.0 with owners
+# Work Packages with owners
 
 ### Project Provisioning Testing
 **Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable provisioning, more confidence in changes / **Ticket(s):** [#342](https://github.com/opendevstack/ods-core/pull/342), [#343](https://github.com/opendevstack/ods-core/issues/343), [#341](https://github.com/opendevstack/ods-core/issues/341)
@@ -37,7 +37,7 @@ Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good 
 
 Using Play framework. Retirement of Akka based quickstarter.
 
-# Suggested Work Packages for OpenDevStack 3.0 which did NOT find a owners yet
+# Suggested Work Packages which did NOT find a owners yet
 
 ### Shared Library Testing
 **Owner(s):** ? / **Size:** M / **Benefit:** Reliable pipelines, more confidence in changes / **Ticket(s):** [#149](https://github.com/opendevstack/ods-jenkins-shared-library/issues/149), [#146](https://github.com/opendevstack/ods-jenkins-shared-library/issues/146)
@@ -70,7 +70,7 @@ Add a `/health` endpoint to each quickstarter and configure a readiness check ag
 The documentation has actually three main target groups: users (people who create projects and build components using quickstarters), administrators (maintaining an OpenDevStack installation) and contributors (developers working on OpenDevStack itself). The documentation should reflect this. Further, where documentation is written (location of the files, how they are linked etc.) is still a bit unclear and can be improved.
 
 
-# Completed Work Packages for OpenDevStack 3.0
+# Completed Work Packages
 
 ### Proper Quota Support for build environment pods
 **Owner(s):** @michaelsauter / **Size:** S / **Benefit:** Less resources used, easier to adapt to different needs for users / **Ticket(s):** [#173](https://github.com/opendevstack/ods-jenkins-shared-library/issues/173)
