@@ -2,11 +2,6 @@ Release timeline: May 2020. Theme: Quality
 
 # Work Packages with owners
 
-### Project Provisioning Testing
-**Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable provisioning, more confidence in changes / **Ticket(s):** [#342](https://github.com/opendevstack/ods-core/pull/342), [#343](https://github.com/opendevstack/ods-core/issues/343), [#341](https://github.com/opendevstack/ods-core/issues/341)
-
-Write automated tests for project creation. Should probably be E2E tests mostly. Run e.g. in Travis or Github Actions.
-
 ### Quickstarter Provisioning Testing
 **Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable quickstarters, more confidence in changes / **Ticket(s):** ?
 
@@ -36,6 +31,18 @@ Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good 
 **Owner(s):** @oalyman / **Size:** S / **Benefit:** More useful Scala quickstarter / **Ticket(s):** ?
 
 Using Play framework. Retirement of Akka based quickstarter.
+
+# Completed Work Packages
+
+### Project Provisioning Testing
+**Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable provisioning, more confidence in changes / **Ticket(s):** [#342](https://github.com/opendevstack/ods-core/pull/342), [#343](https://github.com/opendevstack/ods-core/issues/343), [#341](https://github.com/opendevstack/ods-core/issues/341)
+
+Write automated tests for project creation. Should probably be E2E tests mostly. Run e.g. in Travis or Github Actions.
+
+### Proper Quota Support for build environment pods
+**Owner(s):** @michaelsauter / **Size:** S / **Benefit:** Less resources used, easier to adapt to different needs for users / **Ticket(s):** [#173](https://github.com/opendevstack/ods-jenkins-shared-library/issues/173)
+
+Build slaves should have CPU and memory constraints assigned (fitting to the requirements of the language/framework used). The shared library should expose an easy way to customise those constraints.
 
 # Suggested Work Packages which did NOT find a owners yet
 
@@ -69,13 +76,6 @@ Add a `/health` endpoint to each quickstarter and configure a readiness check ag
 
 The documentation has actually three main target groups: users (people who create projects and build components using quickstarters), administrators (maintaining an OpenDevStack installation) and contributors (developers working on OpenDevStack itself). The documentation should reflect this. Further, where documentation is written (location of the files, how they are linked etc.) is still a bit unclear and can be improved.
 
-
-# Completed Work Packages
-
-### Proper Quota Support for build environment pods
-**Owner(s):** @michaelsauter / **Size:** S / **Benefit:** Less resources used, easier to adapt to different needs for users / **Ticket(s):** [#173](https://github.com/opendevstack/ods-jenkins-shared-library/issues/173)
-
-Build slaves should have CPU and memory constraints assigned (fitting to the requirements of the language/framework used). The shared library should expose an easy way to customise those constraints.
 
 # Horizon / Other potential topics
 
