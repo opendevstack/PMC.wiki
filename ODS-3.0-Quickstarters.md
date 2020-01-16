@@ -1,4 +1,4 @@
-# Quickstarter ownership and quality improvements
+# Overview
 
 Every quickstarter should have at least one maintainer. There could be more maintainers, and maintainers might rotate for every ODS release cylce (half-year). A maintainer should:
 
@@ -12,7 +12,7 @@ Every quickstarter should have at least one maintainer. There could be more main
 
 Having no maintainer for a quickstarter means that this quickstarter is not suitable to be shipped with ODS. As a consequence, that quickstarter should not be part of `ods-quickstarters` going forward, and will have to be moved to some other repository which users of ODS may still use in their installation, but at their own risk.
 
-# Owners
+# Owners for 3.0 cycle:
 
 * airflow-cluster: @hugowschneider @gerardcl
 * be-golang-plain: @michaelsauter, @henrjk
