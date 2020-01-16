@@ -19,13 +19,13 @@ Having no maintainer for a quickstarter means that this quickstarter is not suit
 * be-java-springboot: @stitakis
 * be-python-flask: @buegelbeatz, @henrjk
 * be-scala-akka: discontinued, will be replaced with be-scala-play (owned by @oalyman)
-* docker-plain: does not need a specific owner
 * ds-jupyter-notebook: @hugowschneider @gerardcl
 * ds-ml-service: @sklingel @hugowschneider @gerardcl
 * e2e-cypress: @herrkoch
 * fe-angular: @cschweikert
 * fe-ionic: @rianet, @bljubisic
 * release-manager: @metmajer
+* docker-plain: does not need a specific owner
 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
 
