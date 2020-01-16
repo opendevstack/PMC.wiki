@@ -12,21 +12,24 @@ Every quickstarter should have at least one maintainer. There could be more main
 
 Having no maintainer for a quickstarter means that this quickstarter is not suitable to be shipped with ODS. As a consequence, that quickstarter should not be part of `ods-quickstarters` going forward, and will have to be moved to some other repository which users of ODS may still use in their installation, but at their own risk.
 
-# Owners for 3.0 cycle:
+# Owners for 3.0 cycle
 
 * airflow-cluster: @hugowschneider @gerardcl
 * be-golang-plain: @michaelsauter, @henrjk
 * be-java-springboot: @stitakis
 * be-python-flask: @buegelbeatz, @henrjk
 * be-scala-akka: discontinued, will be replaced with be-scala-play (owned by @oalyman)
-* be-typescript-express:
 * docker-plain: does not need a specific owner
 * ds-jupyter-notebook: @hugowschneider @gerardcl
 * ds-ml-service: @sklingel @hugowschneider @gerardcl
-* ds-rshiny:
 * e2e-cypress: @herrkoch
 * fe-angular: @cschweikert
 * fe-ionic: @rianet, @bljubisic
-* fe-react:
-* fe-vue:
 * release-manager: @metmajer
+
+# Quickstarters WITHOUT owner so far for 3.0 cycle
+
+* be-typescript-express
+* ds-rshiny
+* fe-react
+* fe-vue
