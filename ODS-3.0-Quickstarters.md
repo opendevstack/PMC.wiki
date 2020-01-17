@@ -6,7 +6,7 @@ Every quickstarter should have at least one maintainer. There could be more main
 * ensure that all features (e.g. SonarQube) work out-of-the-box
 * ensure that Nexus is configured correctly as a proxy if applicable
 * ensure completeness of documentation
-* keep an eye on issues on GitHub related to the quickstarter, and answer questions as much as possible
+* keep an eye on issues on GitHub related to the quickstarter
 
 **Being an owner does not mean that you need to provide support to users! Users needing help need to ask on GitHub and/or within BI platforms**
 
