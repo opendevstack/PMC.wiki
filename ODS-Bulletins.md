@@ -20,7 +20,7 @@ Already mentioned in the last bulletin, @hugowschneider has done some truly amaz
 **Noteworthy issues and pull requests**
 
 - Inspecting the active routes in a cluster has become much easier with https://github.com/opendevstack/ods-core/pull/365.
-- More progress was made to restrict resource usage further and to make it more transparent by adding resource constraint to Jenkins build containers: https://github.com/opendevstack/ods-jenkins-shared-library/pull/175
+- More progress was made to restrict resource usage further and to make it more transparent by adding resource constraints to Jenkins build containers: https://github.com/opendevstack/ods-jenkins-shared-library/pull/175
 
 So far - see you next time!
 
