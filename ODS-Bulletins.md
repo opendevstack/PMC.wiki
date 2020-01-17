@@ -1,3 +1,30 @@
+## Issue #5 (2020-01-17)
+
+Hello,
+
+welcome to the first edition of the ODS bulletin in 2020!
+
+**What happened lately?**
+
+_ODS 3.0 planning_
+
+The theme for ODS 3.0 is "quality", and we have collected some work packages that are relevant for this release at https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages. If you want to join forces with an owner of a work package there, reach out! Also, you might want to work on a package that has not found an owner yet - feel free to pick it up :)
+
+Further, https://github.com/opendevstack/PMC/wiki/ODS-3.0-Quickstarters makes quickstarter ownership for the 3.0 cycle transparent. See the "Ownership Overview" section there for goals and scope of this initiative. You'll also see that some quickstarters have not found an owner yet - please help out if you can. If no owner will be found for them, those quickstarters might have to be moved to another repository to mark their lack of maintenance.
+
+_Testing setup for ODS core_
+
+Already mentioned in the last bulletin, @hugowschneider has done some truly amazing work on adding tests for the core infrastructure (https://github.com/opendevstack/ods-core/pull/356). Definitely check it out! It also transitions the tests from Travis to GitHub Actions, which were found to be more reliable.
+
+
+**Noteworthy issues and pull requests**
+
+- Inspecting the active routes in a cluster has become much easier with https://github.com/opendevstack/ods-core/pull/365.
+- More progress was made to restrict resource usage further and to make it more transparent by adding resource constraint to Jenkins build containers: https://github.com/opendevstack/ods-jenkins-shared-library/pull/175
+
+So far - see you next time!
+
+
 ## Issue #4 (2019-12-19)
 
 Hello,
