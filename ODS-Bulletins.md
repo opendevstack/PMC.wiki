@@ -1,4 +1,4 @@
-## Issue #4
+## Issue #4 (2019-12-19)
 
 Hello,
 
@@ -29,7 +29,7 @@ And that's a wrap for this year.
 Merry Christmas to everyone and see you again in 2020!
 
 
-## Issue #3
+## Issue #3 (2019-12-04)
 
 Hello,
 
