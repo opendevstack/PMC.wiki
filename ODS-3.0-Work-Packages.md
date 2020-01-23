@@ -5,7 +5,7 @@ Release timeline: May 2020. Theme: Quality
 ### Quickstarter Testing
 **Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable quickstarters, more confidence in changes / **Ticket(s):** ?
 
-Write automated tests for each quickstarter creation. Should probably be E2E tests mostly, ideally all the way from provisioning through to running component. Run e.g. in Github Actions. There are two parts of this:
+Write automated tests for each quickstarter creation. Should probably be E2E tests mostly, ideally all the way from provisioning through to running component. Run in Github Actions. There are two parts of this:
 
 1. Test quickstarter provisioning. This is the "easy" part, and should be almost the same for all quickstarters: we need to run the pipeline and ensure that the repo is created and has the expected files in it.
 2. Test quickstarter building. This is the difficult part as it involves lots of services such as Nexus / SonarQube and differs between each quickstarter.
