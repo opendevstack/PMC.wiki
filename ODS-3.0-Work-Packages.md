@@ -49,7 +49,7 @@ Write automated tests for project creation. Should probably be E2E tests mostly.
 
 Build slaves should have CPU and memory constraints assigned (fitting to the requirements of the language/framework used). The shared library should expose an easy way to customise those constraints.
 
-# Suggested Work Packages which did NOT find a owners yet
+# Suggested Work Packages which did NOT find owners yet
 
 ### Shared Library Testing
 **Owner(s):** ? / **Size:** M / **Benefit:** Reliable pipelines, more confidence in changes / **Ticket(s):** [#149](https://github.com/opendevstack/ods-jenkins-shared-library/issues/149), [#146](https://github.com/opendevstack/ods-jenkins-shared-library/issues/146)
