@@ -33,3 +33,5 @@ Having no maintainer for a quickstarter means that this quickstarter is not suit
 * ds-rshiny
 * fe-react
 * fe-vue
+
+These will be moved to the `extra-quickstarters` repository if no owner updates them for 3.0.
