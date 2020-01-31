@@ -18,7 +18,7 @@ Having no maintainer for a quickstarter means that this quickstarter is not suit
 * be-golang-plain: @michaelsauter, @henrjk
 * be-java-springboot: @stitakis
 * be-python-flask: @buegelbeatz, @henrjk
-* be-scala-akka: discontinued, will be replaced with be-scala-play (owned by @oalyman)
+* be-scala-play: @oalyman
 * ds-jupyter-notebook: @hugowschneider @gerardcl
 * ds-ml-service: @sklingel @hugowschneider @gerardcl
 * e2e-cypress: @herrkoch
