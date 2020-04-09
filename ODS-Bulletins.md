@@ -19,7 +19,7 @@ The ods-jenkins-shared-library is, as a Jenkins Pipeline which basically consist
 
 - Many administration tasks can now be done via `Makefile` targets available in the `ods-core` repository. The initial PR was https://github.com/opendevstack/ods-core/pull/395. In the meantime, there have been some improvements, and while there are still some gaps, this already makes installing, updating and maintaining ODS much easier
 - The provisioning app runs preflight checks now to ensure everything is prepared before creating projects (https://github.com/opendevstack/ods-provisioning-app/pull/377 and https://github.com/opendevstack/ods-provisioning-app/pull/379)
-- There's ongoing work to publish the provisioning app image publicly to dramatically reduce the installation effort. The first step has been done by moving the certificate setup to the runtime (https://github.com/opendevstack/ods-provisioning-app/pull/406). More to come!
+- There's ongoing work to publish the provisioning app image on Docker Hub to dramatically reduce the installation effort. The first step has been done by moving the certificate setup to the runtime (https://github.com/opendevstack/ods-provisioning-app/pull/406). More to come!
 
 That's it for now - next update in two weeks time!
 
