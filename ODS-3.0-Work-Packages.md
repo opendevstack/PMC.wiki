@@ -36,6 +36,9 @@ Using Play framework. Retirement of Akka based quickstarter.
 
 Write automated tests for project creation. Should probably be E2E tests mostly. Run e.g. in Travis or Github Actions.
 
+### Quickstarter Pipeline
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Improve consistency, make it easier to author quickstarters / **Ticket(s):** [#230](https://github.com/opendevstack/ods-jenkins-shared-library/pull/230)
+
 ### Proper Quota Support for build environment pods
 **Owner(s):** @michaelsauter / **Size:** S / **Benefit:** Less resources used, easier to adapt to different needs for users / **Ticket(s):** [#173](https://github.com/opendevstack/ods-jenkins-shared-library/issues/173)
 
