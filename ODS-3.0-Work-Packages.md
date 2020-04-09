@@ -32,8 +32,10 @@ Users should not need to enter their password in the prov-app, but rather authen
 
 Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good default.
 
-### Good Scala quickstarter
-**Owner(s):** @oalyman / **Size:** S / **Benefit:** More useful Scala quickstarter / **Ticket(s):** ?
+### Move provisioning app to central CD namespace
+**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ?
+
+Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace.
 
 Using Play framework. Retirement of Akka based quickstarter.
 
@@ -49,12 +51,13 @@ Write automated tests for project creation. Should probably be E2E tests mostly.
 
 Build slaves should have CPU and memory constraints assigned (fitting to the requirements of the language/framework used). The shared library should expose an easy way to customise those constraints.
 
-# Suggested Work Packages which did NOT find owners yet
+### Good Scala quickstarter
+**Owner(s):** @oalyman / **Size:** S / **Benefit:** More useful Scala quickstarter / **Ticket(s):** ?
 
 ### Shared Library Testing
-**Owner(s):** ? / **Size:** M / **Benefit:** Reliable pipelines, more confidence in changes / **Ticket(s):** [#149](https://github.com/opendevstack/ods-jenkins-shared-library/issues/149), [#146](https://github.com/opendevstack/ods-jenkins-shared-library/issues/146)
+**Owner(s):** @renedupont / **Size:** M / **Benefit:** Reliable pipelines, more confidence in changes / **Ticket(s):** [#149](https://github.com/opendevstack/ods-jenkins-shared-library/issues/149), [#146](https://github.com/opendevstack/ods-jenkins-shared-library/issues/146)\
 
-Write automated tests for the shared library. Could be a mixed of tests with mocks and E2E tests. Run e.g. in Travis or Github Actions.
+# Suggested Work Packages which did NOT find owners yet
 
 ### Proper templating for quickstarters
 **Owner(s):** ? / **Size:** S / **Benefit:** Easier to write and modify quickstarters / **Ticket(s):** [#15](https://github.com/opendevstack/ods-quickstarters/issues/15)
@@ -65,11 +68,6 @@ Instead of `sed` replacements, use a proper templating approach to render e.g. `
 **Owner(s):** ? / **Size:** S / **Benefit:** Quicker to create a release / **Ticket(s):** [#197](https://github.com/opendevstack/ods-core/issues/197)
 
 The changelog should be auto-generated from pull requests so that no manual process is required.
-
-### Move provisioning app to central CD namespace
-**Owner(s):** ? / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ?
-
-Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace.
 
 ### Component Health Checks
 **Owner(s):** ? / **Size:** M / **Benefit:** Zero-downtime rolling deployments / **Ticket(s):** [#11](https://github.com/opendevstack/ods-quickstarters/issues/11)
