@@ -1,3 +1,28 @@
+## Issue #6 (2020-04-09)
+
+Hello,
+
+welcome back to a new edition of the ODS bulletin! It's been a really long while since the last one ... but here's to a new start!
+
+**What happened lately?**
+
+_ODS 2.x tuning_
+
+There has been lots of work on the 2.x branch to squash bugs, especially around quickstarters (just see the huge list of closed PRs there: https://github.com/opendevstack/ods-quickstarters/pulls?page=2&q=is%3Apr+is%3Aclosed. As so many things have been fixed, we'll tag this new state with `v2.1` soon.
+
+_Shared library improvements_
+
+The ods-jenkins-shared-library is, as a Jenkins Pipeline which basically consists only of side-effects, tricky to test. However, some recent restructuring (https://github.com/opendevstack/ods-jenkins-shared-library/pull/202) has made testing a lot easier and with ongoing work we're improving the quality bit by bit. Further, there is a new pipeline for quickstarters now, which should make it easier to author quickstarters and which will lead to more consistency and fewer bugs. Most quickstarters still need to be converted to it, but you can see the impact on the be-golang-plain quickstarter here: https://github.com/opendevstack/ods-quickstarters/pull/222.
+
+
+**Noteworthy issues and pull requests**
+
+- Many administration tasks can now be done via `Makefile` targets available in the `ods-core` repository. The initial PR was https://github.com/opendevstack/ods-core/pull/395. In the meantime, there have been some improvements, and while there are still some gaps, this already makes installing, updating and maintaining ODS much easier
+- The provisioning app runs preflight checks now to ensure everything is prepared before creating projects (https://github.com/opendevstack/ods-provisioning-app/pull/377 and https://github.com/opendevstack/ods-provisioning-app/pull/379)
+- There's ongoing work to publish the provisioning app image publicly to dramatically reduce the installation effort. The first step has been done by moving the certificate setup to the runtime (https://github.com/opendevstack/ods-provisioning-app/pull/406). More to come!
+
+That's it for now - next update in two weeks time!
+
 ## Issue #5 (2020-01-17)
 
 Hello,
