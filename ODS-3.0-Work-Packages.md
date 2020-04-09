@@ -27,8 +27,6 @@ Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good 
 
 Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace.
 
-Using Play framework. Retirement of Akka based quickstarter.
-
 # Completed Work Packages
 
 ### Project Provisioning Testing
@@ -45,7 +43,9 @@ Write automated tests for project creation. Should probably be E2E tests mostly.
 Build slaves should have CPU and memory constraints assigned (fitting to the requirements of the language/framework used). The shared library should expose an easy way to customise those constraints.
 
 ### Good Scala quickstarter
-**Owner(s):** @oalyman / **Size:** S / **Benefit:** More useful Scala quickstarter / **Ticket(s):** ?
+**Owner(s):** @oalyman / **Size:** S / **Benefit:** More useful Scala quickstarter / **Ticket(s):** [#115](https://github.com/opendevstack/ods-quickstarters/pull/115)
+
+Using Play framework. Retirement of Akka based quickstarter.
 
 ### Initiate Shared Library Testing
 **Owner(s):** @renedupont / **Size:** M / **Benefit:** Reliable pipelines, more confidence in changes / **Ticket(s):** [#149](https://github.com/opendevstack/ods-jenkins-shared-library/issues/149), [#146](https://github.com/opendevstack/ods-jenkins-shared-library/issues/146)
