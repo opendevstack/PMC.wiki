@@ -30,6 +30,14 @@ Most ODS users do not develop on the provisioning app, therefore ODS should ship
 
 The documentation has actually three main target groups: users (people who create projects and build components using quickstarters), administrators (maintaining an OpenDevStack installation) and contributors (developers working on OpenDevStack itself). The documentation should reflect this. Further, where documentation is written (location of the files, how they are linked etc.) is still a bit unclear and can be improved.
 
+### Refactoring of provisioning app frontend
+**Owner(s):** @netzartist / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ?
+
+### Tailor deploy in component pipeline
+**Owner(s):** @ michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96)
+
+Revamp both look&feel and code.
+
 # Completed Work Packages
 
 ### SonarQube Pull Request integration
@@ -87,11 +95,9 @@ The changelog should be auto-generated from pull requests so that no manual proc
 Add a `/health` endpoint to each quickstarter and configure a readiness check against it.
 
 
-# Horizon / Other potential topics
+# Horizon / Potential topics for v4.0
 
-- Refactoring of provisioning app frontend (unclear what it should be, might depend on BE refactor)
 - Image Scanning and runtime protection (Aqua Security?) -> @rdupont
 - Installation automation (might be easier after testing is complete)
 - OpenShift 4 support (should come, but no urgent need right now, maybe in second half of 2020)
 - Project specific Nexus and SonarQube access (currently feels like it needs more time/input)
-- Tailor deploy (depending on MRO input concept and general approach to infrastructure-as-code approach for OpenShift)
