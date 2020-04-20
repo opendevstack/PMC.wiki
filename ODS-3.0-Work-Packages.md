@@ -34,11 +34,6 @@ The documentation has actually three main target groups: users (people who creat
 
 Annotate pull requests with feedback from SonarQube.
 
-### Project Provisioning Testing
-**Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable provisioning, more confidence in changes / **Ticket(s):** [#342](https://github.com/opendevstack/ods-core/pull/342), [#343](https://github.com/opendevstack/ods-core/issues/343), [#341](https://github.com/opendevstack/ods-core/issues/341)
-
-Write automated tests for project creation. Should probably be E2E tests mostly. Run e.g. in Travis or Github Actions.
-
 ### Quickstarter Pipeline
 **Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Improve consistency, make it easier to author quickstarters / **Ticket(s):** [#230](https://github.com/opendevstack/ods-jenkins-shared-library/pull/230)
 
@@ -51,6 +46,11 @@ Build slaves should have CPU and memory constraints assigned (fitting to the req
 **Owner(s):** @oalyman / **Size:** S / **Benefit:** More useful Scala quickstarter / **Ticket(s):** [#115](https://github.com/opendevstack/ods-quickstarters/pull/115)
 
 Using Play framework. Retirement of Akka based quickstarter.
+
+### Project Provisioning Testing
+**Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable provisioning, more confidence in changes / **Ticket(s):** [#342](https://github.com/opendevstack/ods-core/pull/342), [#343](https://github.com/opendevstack/ods-core/issues/343), [#341](https://github.com/opendevstack/ods-core/issues/341)
+
+Write automated tests for project creation. Should probably be E2E tests mostly. Run e.g. in Travis or Github Actions.
 
 ### Initiate Shared Library Testing
 **Owner(s):** @renedupont / **Size:** M / **Benefit:** Reliable pipelines, more confidence in changes / **Ticket(s):** [#149](https://github.com/opendevstack/ods-jenkins-shared-library/issues/149), [#146](https://github.com/opendevstack/ods-jenkins-shared-library/issues/146)
