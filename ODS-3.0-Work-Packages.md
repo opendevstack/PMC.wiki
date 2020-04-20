@@ -1,5 +1,7 @@
 Release timeline: Early June 2020.
 
+Table of Contents:
+
 * [Work Packages with owners](#work-packages-with-owners)
 * [Completed Work Packages](#completed-work-packages)
 * [Suggested Work Packages which did NOT find owners yet](#suggested-work-packages-which-did-not-find-owners-yet)
