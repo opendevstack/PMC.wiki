@@ -109,6 +109,24 @@ It should be easy to install ODS locally - using the new Makefile targets and re
 
 Setting up Atlassian should be brought up-to-date and integrated into the rest of the setup.
 
+# Discussion Points
+
+## Central document generation service
+
+Right now each project gets a generation service when the "release-manager" quickstarter is provisioned.
+
+Pros:
+- Each service only gets requests from one project, so load is low
+- Each project can customise whatever they want (right now the only easy to spot knob is to customise the location of the templates)
+
+Cons:
+- Quickstarter does setup in the *-cd project which no other quickstarter does
+- Uses lots of resources
+- Load is probably not that high given that only requests would only be initiated from developers, which is a relatively low number
+- Updating deployed services is hard because ODS does not reach into projects
+- Customisation (e.g. of templates) might not even be wanted.
+
+Given the list of cons, I propose to go with a centrally deployed service (like SonarQube, Nexus, ...). That still allows people to deploy there own service if really needed, but lifts the burden of everyone who does not want that, and makes it easier for admins to maintain.
 
 # Horizon / Potential topics for v4.0
 
