@@ -1,7 +1,10 @@
 Release timeline: Early June 2020.
 
-* [Work Packages with owners](https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages#work-packages-with-owners)
-* dfgds
+* [Work Packages with owners](#work-packages-with-owners)
+* [Completed Work Packages](https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages#completed-work-packages)
+* [Suggested Work Packages which did NOT find owners yet](https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages#suggested-work-packages-which-did-not-find-owners-yet)
+* [Discussion Points](https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages#discussion-points)
+* [Horizon / Potential topics for v4.0](https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages#horizon--potential-topics-for-v40)
 
 # Work Packages with owners
 
