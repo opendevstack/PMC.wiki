@@ -17,10 +17,13 @@ Users should not need to enter their password in the prov-app, but rather authen
 
 Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good default.
 
+### Provide prebuilt images of provisioning app and documentation generation service
+**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419)
+
 ### Move provisioning app to central CD namespace
 **Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ?
 
-Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace.
+Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace. We should also think about using this opportunity to rename the central namespace from `cd` to `ods`.
 
 ### Documentation re-organisation, extension, cleanup ...
 **Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Easier to find relevant information; clearer for contributors / **Ticket(s):** [#20](https://github.com/opendevstack/ods-documentation/issues/20), [#25](https://github.com/opendevstack/ods-documentation/issues/25), [#24](https://github.com/opendevstack/ods-documentation/issues/24), ...
