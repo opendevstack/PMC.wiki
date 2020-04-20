@@ -146,6 +146,5 @@ Given the list of cons, I propose to go with a centrally deployed service (like 
 # Horizon / Potential topics for v4.0
 
 - Image Scanning and runtime protection (Aqua Security?) -> @rdupont
-- Installation automation (might be easier after testing is complete)
 - OpenShift 4 support (should come, but no urgent need right now, maybe in second half of 2020)
 - Project specific Nexus and SonarQube access (currently feels like it needs more time/input)
