@@ -2,15 +2,10 @@ Release timeline: May 2020. Theme: Quality
 
 # Work Packages with owners
 
-### Image Building Testing
+### Testing Image Build
 **Owner(s):** @henrjk / **Size:** S / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ?
 
 Write automated tests for all images (Jenkins master/slave/webhook-proxy, SonarQube). Ideally for CentOS and RHEL. Run e.g. in Travis or Github Actions.
-
-### SonarQube Pull Request integration
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Improve code quality, bring SonarQube closer into feedback loop / **Ticket(s):** [#174](https://github.com/opendevstack/ods-jenkins-shared-library/issues/174)
-
-Annotate pull requests with feedback from SonarQube.
 
 ### Refactor provisioning app authentication
 **Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s):** ?
@@ -28,6 +23,11 @@ Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good 
 Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace.
 
 # Completed Work Packages
+
+### SonarQube Pull Request integration
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Improve code quality, bring SonarQube closer into feedback loop / **Ticket(s):** [#174](https://github.com/opendevstack/ods-jenkins-shared-library/issues/174)
+
+Annotate pull requests with feedback from SonarQube.
 
 ### Project Provisioning Testing
 **Owner(s):** @hugowschneider, ? / **Size:** M / **Benefit:** Reliable provisioning, more confidence in changes / **Ticket(s):** [#342](https://github.com/opendevstack/ods-core/pull/342), [#343](https://github.com/opendevstack/ods-core/issues/343), [#341](https://github.com/opendevstack/ods-core/issues/341)
