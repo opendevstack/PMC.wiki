@@ -109,6 +109,11 @@ It should be easy to install ODS locally - using the new Makefile targets and re
 
 Setting up Atlassian should be brought up-to-date and integrated into the rest of the setup.
 
+### Execute MRO on slave
+**Owner(s):** ? / **Size:** M / **Benefit:** Less issues with state, fewer hacks in code  / **Ticket(s):** ?
+
+Right now the MRO jumps between slave (for OpenShift interaction) and master. This requires lots of hacks, and is quite brittler. Further, I believe it to be best-practice to do all work in a slave to avoid dealing with lots of state on the master node.
+
 # Discussion Points
 
 ## Merge MRO and shared library
