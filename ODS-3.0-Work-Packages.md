@@ -82,7 +82,7 @@ We will focus to get (1) done for now as that already provides huge value.
 ### Proper templating for quickstarters
 **Owner(s):** ? / **Size:** S / **Benefit:** Easier to write and modify quickstarters / **Ticket(s):** [#15](https://github.com/opendevstack/ods-quickstarters/issues/15)
 
-Instead of `sed` replacements, use a proper templating approach to render e.g. `Jenkinsfile.template` or `sonar-project.properties.template`.
+Instead of `sed` replacements, use a proper templating approach to render e.g. `Jenkinsfile.template` or `sonar-project.properties.template`. This could also benefit other, custom files in quickstarters.
 
 ### GitHub Changelog Automation
 **Owner(s):** ? / **Size:** S / **Benefit:** Quicker to create a release / **Ticket(s):** [#197](https://github.com/opendevstack/ods-core/issues/197)
@@ -110,6 +110,16 @@ It should be easy to install ODS locally - using the new Makefile targets and re
 Setting up Atlassian should be brought up-to-date and integrated into the rest of the setup.
 
 # Discussion Points
+
+## Merge MRO and shared library
+
+We have two Jenkins shared libraries: ods-jenkins-shared-library and ods-mro-jenkins-shared-library. I propose to have just one repo:
+
+- Both use the same language and similar dependencies. Having both in one repo makes it easier to manage this.
+- Both should use the same approach (architecture) and style (CodeNarc) to make it easy for developers to understand and contribute
+- ods-jenkins-shared-library already offers two pipelines: one for component, one for quickstarters. We could easily offer a third for orchestration
+- There is lots of duplicated code with minor modifications (e.g. interaction with OpenShift, Bitbucket, ...)
+- There is a huge interdependency between both. Both have an unwritten contract - what the MRO expects of the component pipeline. This leads to brittleness. Evidence: often changes require a PR in both repos, and the versions between both need to be aligned.
 
 ## Central document generation service
 
