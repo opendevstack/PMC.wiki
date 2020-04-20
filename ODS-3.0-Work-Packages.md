@@ -33,10 +33,10 @@ The documentation has actually three main target groups: users (people who creat
 ### Refactoring of provisioning app frontend
 **Owner(s):** @netzartist / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ?
 
+Revamp both look&feel and code.
+
 ### Tailor deploy in component pipeline
 **Owner(s):** @ michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96)
-
-Revamp both look&feel and code.
 
 # Completed Work Packages
 
