@@ -11,50 +11,50 @@ Table of Contents:
 # Work Packages with owners
 
 ### Testing Image Build
-**Owner(s):** @henrjk / **Size:** S / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ?
+**Owner(s):** @henrjk / **Size:** S / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ? / **Status:** in progress
 
 Write automated tests for all images (Jenkins master/slave/webhook-proxy, SonarQube). Ideally for CentOS and RHEL. Run e.g. in Travis or Github Actions.
 
 ### Refactor provisioning app authentication
-**Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s):** ?
+**Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s):** ? / **Status:** ?
 
 Users should not need to enter their password in the prov-app, but rather authenticate via OpenID Connect. Further, the prov-app should use a technical user to communicate with other services such as Jira, Bitbucket, etc. if possible
 
 ### Gateway quickstarter
-**Owner(s):** @gerardcl / **Size:** M / **Benefit:** Plug-and-play gateway quickstarter / **Ticket(s):** [#56](https://github.com/opendevstack/ods-quickstarters/issues/56)
+**Owner(s):** @gerardcl / **Size:** M / **Benefit:** Plug-and-play gateway quickstarter / **Ticket(s):** [#56](https://github.com/opendevstack/ods-quickstarters/issues/56) / **Status:** ?
 
 Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good default.
 
 ### Provide prebuilt images of provisioning app and documentation generation service
-**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419)
+**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419) / **Status:** in progress
 
 Allows user to consume them without building. Done already for prov-app.
 
 ### Move provisioning app to central CD namespace
-**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ?
+**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ? / **Status:** upcoming
 
 Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace. We should also think about using this opportunity to rename the central namespace from `cd` to `ods`.
 
 ### Documentation re-organisation, extension, cleanup ...
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Easier to find relevant information; clearer for contributors / **Ticket(s):** [#20](https://github.com/opendevstack/ods-documentation/issues/20), [#25](https://github.com/opendevstack/ods-documentation/issues/25), [#24](https://github.com/opendevstack/ods-documentation/issues/24), ...
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Easier to find relevant information; clearer for contributors / **Ticket(s):** [#20](https://github.com/opendevstack/ods-documentation/issues/20), [#25](https://github.com/opendevstack/ods-documentation/issues/25), [#24](https://github.com/opendevstack/ods-documentation/issues/24), ... / **Status:** in progress
 
 The documentation has actually three main target groups: users (people who create projects and build components using quickstarters), administrators (maintaining an OpenDevStack installation) and contributors (developers working on OpenDevStack itself). The documentation should reflect this. Further, where documentation is written (location of the files, how they are linked etc.) is still a bit unclear and can be improved.
 
 ### Refactoring of provisioning app frontend
-**Owner(s):** @netzartist / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ?
+**Owner(s):** @netzartist / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ? / **Status:** in progress
 
 Revamp both look&feel and code.
 
 ### Tailor deploy in component pipeline
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96)
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96) / **Status:** upcoming
 
 ### Monorepo support
-**Owner(s):** @clemensutschig / **Size:** L / **Benefit:** Support typical use case better / **Ticket(s):** [#222](https://github.com/opendevstack/ods-jenkins-shared-library/issues/222)
+**Owner(s):** @clemensutschig / **Size:** L / **Benefit:** Support typical use case better / **Ticket(s):** [#222](https://github.com/opendevstack/ods-jenkins-shared-library/issues/222) / **Status:** in progress
 
 Allow to build multiple deployments / one deployment with multiple containers from one repository.
 
 ### Separate quickstarter config in prov-app from application properties
-**Owner(s):** @stitakis / **Size:** M / **Benefit:** Easier installation and use of own quickstarters / **Ticket(s):** [#363](https://github.com/opendevstack/ods-provisioning-app/issues/363)
+**Owner(s):** @stitakis / **Size:** M / **Benefit:** Easier installation and use of own quickstarters / **Ticket(s):** [#363](https://github.com/opendevstack/ods-provisioning-app/issues/363) / **Status:** upcoming
 
 Quickstarters are configured in the `application.properties` ConfigMap, which makes it hard to compare the contents of this resource, and therefore makes it hard to configure your own, local, quickstarters. The configuration should be elsewhere (options are: other ConfigMap, mounted file, reading from Git repo)
 
