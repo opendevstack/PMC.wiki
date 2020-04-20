@@ -94,6 +94,21 @@ The changelog should be auto-generated from pull requests so that no manual proc
 
 Add a `/health` endpoint to each quickstarter and configure a readiness check against it.
 
+### Nexus configuration / installation
+**Owner(s):** ? / **Size:** M / **Benefit:** Easier installation / **Ticket(s):** ?
+
+There are some configuration examples / scripts, but they are hard to use (only from outdated VM setup). It would be good to update the scripts, and allow them to be used easily for VM/non-VM setups, e.g. by exposing them as a Makefile target. [#423](https://github.com/opendevstack/ods-core/issues/423)
+
+### Revamp local setup
+**Owner(s):** ? / **Size:** M / **Benefit:** Easier installation / **Ticket(s):** ?
+
+It should be easy to install ODS locally - using the new Makefile targets and revamped infrastructure setup.
+
+### Revamp infrastructure setup
+**Owner(s):** ? / **Size:** M / **Benefit:** Easier installation / **Ticket(s):** ?
+
+Setting up Atlassian should be brought up-to-date and integrated into the rest of the setup.
+
 
 # Horizon / Potential topics for v4.0
 
