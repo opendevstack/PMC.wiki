@@ -28,6 +28,8 @@ Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good 
 ### Provide prebuilt images of provisioning app and documentation generation service
 **Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419)
 
+Allows user to consume them without building. Done already for prov-app.
+
 ### Move provisioning app to central CD namespace
 **Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ?
 
