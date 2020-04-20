@@ -51,6 +51,11 @@ Revamp both look&feel and code.
 
 Allow to build multiple deployments / one deployment with multiple containers from one repository.
 
+### Separate quickstarter config in prov-app from application properties
+**Owner(s):** @stitakis / **Size:** M / **Benefit:** Easier installation and use of own quickstarters / **Ticket(s):** [#363](https://github.com/opendevstack/ods-provisioning-app/issues/363)
+
+Quickstarters are configured in the `application.properties` ConfigMap, which makes it hard to compare the contents of this resource, and therefore makes it hard to configure your own, local, quickstarters. The configuration should be elsewhere (options are: other ConfigMap, mounted file, reading from Git repo)
+
 # Completed Work Packages
 
 ### SonarQube Pull Request integration
