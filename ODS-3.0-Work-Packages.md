@@ -44,7 +44,12 @@ The documentation has actually three main target groups: users (people who creat
 Revamp both look&feel and code.
 
 ### Tailor deploy in component pipeline
-**Owner(s):** @ michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96)
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96)
+
+### Monorepo support
+**Owner(s):** @clemensutschig / **Size:** L / **Benefit:** Support typical use case better / **Ticket(s):** [#222](https://github.com/opendevstack/ods-jenkins-shared-library/issues/222)
+
+Allow to build multiple deployments / one deployment with multiple containers from one repository.
 
 # Completed Work Packages
 
