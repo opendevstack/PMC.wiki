@@ -1,4 +1,4 @@
-Release timeline: May 2020. Theme: Quality
+Release timeline: Early June 2020. Theme: Quality
 
 # Work Packages with owners
 
