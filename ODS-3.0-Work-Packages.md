@@ -1,4 +1,7 @@
-Release timeline: Early June 2020. Theme: Quality
+Release timeline: Early June 2020.
+
+* [Work Packages with owners](https://github.com/opendevstack/PMC/wiki/ODS-3.0-Work-Packages#work-packages-with-owners)
+* dfgds
 
 # Work Packages with owners
 
