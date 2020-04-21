@@ -50,6 +50,9 @@ Allow to build multiple deployments / one deployment with multiple containers fr
 
 Quickstarters are configured in the `application.properties` ConfigMap, which makes it hard to compare the contents of this resource, and therefore makes it hard to configure your own, local, quickstarters. The configuration should be elsewhere (options are: other ConfigMap, mounted file, reading from Git repo)
 
+### QS code coverage reporting (especially important for SQ)
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213) / **Status:** upcoming
+
 # Completed Work Packages
 
 ### Monorepo support
