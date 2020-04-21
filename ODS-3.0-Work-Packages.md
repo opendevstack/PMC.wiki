@@ -53,6 +53,9 @@ Quickstarters are configured in the `application.properties` ConfigMap, which ma
 ### QS code coverage reporting (especially important for SQ)
 **Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213) / **Status:** upcoming
 
+### Merge MRO in shared lib
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** ? / **Status:** upcoming
+
 # Completed Work Packages
 
 ### Monorepo support
