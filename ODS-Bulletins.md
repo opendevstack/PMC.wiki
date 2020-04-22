@@ -7,6 +7,7 @@ welcome to the 7th edition of the ODS bulletin! Work on 3.0 is progressing a lot
 **What happened lately?**
 
 _Monorepo support_
+
 ODS has only supported one repo = one component (meaning one Deployment with one container) so far. However, there are many use cases where this is not ideal (e.g. Node-based backend and frontend in one repo). Pull request https://github.com/opendevstack/ods-jenkins-shared-library/pull/242 allows to handle these use cases much easier, and paves the way to have multiple deployments from one repository, or multiple containers within one deployment.
 
 _Pull Request Decoration from SonarQube_
