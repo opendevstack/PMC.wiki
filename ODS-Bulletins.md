@@ -1,3 +1,31 @@
+## Issue #7 (2020-04-22)
+
+Hello,
+
+welcome to the 7th edition of the ODS bulletin! Work on 3.0 is progressing a lot. As always, the project status is tracked at https://github.com/orgs/opendevstack/projects/9.
+
+**What happened lately?**
+
+_Monorepo support_
+ODS has only supported one repo = one component (meaning one Deployment with one container) so far. However, there are many use cases where this is not ideal (e.g. Node-based backend and frontend in one repo). Pull request https://github.com/opendevstack/ods-jenkins-shared-library/pull/242 allows to handle these use cases much easier, and paves the way to have multiple deployments from one repository, or multiple containers within one deployment.
+
+_Pull Request Decoration from SonarQube_
+
+Finally, decorating pull requests in Bitbucket with analysis from SonarQube has landed in master: https://github.com/opendevstack/ods-jenkins-shared-library/pull/243. This means that if you push a branch, and SonarQube finds a PR for it, it will add comments in the PR.
+
+_Documentation Update_
+
+Our hosted documentation (https://www.opendevstack.org/ods-documentation/) has received significant updates: it is now more targeted towards users of ODS (and information only relevant to administrators or developers has been extracted into separate areas). Also, the documentation has been re-organised internally to allow more consistency and easier contribution. Finally, the default displayed version is 2.x now. If you want to see the documentation for master, you need to switch to version "3.x Preview".
+
+
+**Noteworthy issues and pull requests**
+
+- There's a new ods-contrib repo (https://github.com/BIX-Digital/ods-contrib) which contains some scripts that are not core to ODS, but that many users might find useful. Right now, there are scripts to check for unsecure routes, as well as a script to experiment with quickstarters locally.
+- The Snyk stage has received a couple of updates: It now allows to choose the severity threshold (https://github.com/opendevstack/ods-jenkins-shared-library/pull/247) and calls monitor/test in the recommended order (https://github.com/opendevstack/ods-jenkins-shared-library/pull/259)
+- https://github.com/opendevstack/ods-quickstarters/pull/232 suggests a new NodeJS slave image, which is based on version 12 (instead of 10) currently. Here we still need to figure out how to best do the versioning.
+
+That's it for today!
+
 ## Issue #6 (2020-04-09)
 
 Hello,
