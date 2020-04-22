@@ -2,7 +2,7 @@
 
 Hello,
 
-welcome to the 7th edition of the ODS bulletin! Work on 3.0 is progressing a lot. As always, the project status is tracked at https://github.com/orgs/opendevstack/projects/9.
+welcome to the 7th edition of the ODS bulletin! Work on 3.0 is progressing a lot, with a target release date in June. As always, the project status is tracked at https://github.com/orgs/opendevstack/projects/9.
 
 **What happened lately?**
 
