@@ -15,6 +15,7 @@ Having no maintainer for a quickstarter means that this quickstarter is not suit
 # Owners for 3.0 cycle
 
 * airflow-cluster: @hugowschneider @gerardcl
+* be-gateway-nginx: @gerardcl
 * be-golang-plain: @michaelsauter, @henrjk
 * be-java-springboot: @stitakis
 * be-python-flask: @buegelbeatz, @henrjk
