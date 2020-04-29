@@ -4,8 +4,8 @@
 
 **Roadmap**:
 - [#510](https://github.com/opendevstack/ods-core/issues/510): ODS Dev Env automated installation on centos (script installation of ODS in a centos 7.7+ VM w/o Atlassian stack, nexus and sonarqube) for local E2E Test "Create project" 
-- Scripted creation of VM Ware image (alternatively VirtualBox, AMI)
-- Integration with github (polling strategy) for VM image creation and upload to S3
+- Scripted creation of VM Ware image (to considers alternatively VirtualBox, AMI, Vagrant, etc...)
+- Setup minimal CI infrastructure (in AWS) that integrates with github (polling strategy), creates VM images of ODS Dev Env and publish to S3.
 - Automated scripted installation of Atlassian stack (docker images bitbucket, jira, confluence and crowd) in ODS image (resolve licenses installation)
 - Automated scripted installation of Sonarqube in ODS image
 - Automated scripted installation of Nexus in ODS image
