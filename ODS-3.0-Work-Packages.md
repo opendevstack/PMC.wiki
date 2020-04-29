@@ -57,7 +57,7 @@ Quickstarters are configured in the `application.properties` ConfigMap, which ma
 **Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** ? / **Status:** upcoming
 
 ### ODS Dev Env and E2E Test
-**Owners(s):** @stitakis and @georgfedermann / **Size:** L / **Benefit:** High increase of consistency & developerment productivity / **Status:** upcoming / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Test
+**Owners(s):** @stitakis and @georgfedermann / **Size:** L / **Benefit:** High increase of consistency & developerment productivity / **Status:** upcoming / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
 
 Full automated creation of a virtual machine with full installed ODS version + dependencies (Atlassian stack) 
 
