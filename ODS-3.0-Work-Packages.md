@@ -53,9 +53,6 @@ Quickstarters are configured in the `application.properties` ConfigMap, which ma
 ### QS code coverage reporting (especially important for SQ)
 **Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213) / **Status:** upcoming
 
-### Merge MRO in shared lib
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** ? / **Status:** upcoming
-
 ### ODS Dev Env and E2E Test
 **Owners(s):** @stitakis and @georgfedermann / **Size:** L / **Benefit:** High increase of consistency & developerment productivity / **Status:** upcoming / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
 
@@ -64,6 +61,10 @@ Full automated creation of a virtual machine with full installed ODS version + d
 E2E Tests will assure that the ODS installation is done properly and is fully functional
 
 # Completed Work Packages
+
+### Merge MRO in shared lib
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** ?
+
 
 ### Monorepo support
 **Owner(s):** @clemensutschig / **Size:** L / **Benefit:** Support typical use case better / **Ticket(s):** [#222](https://github.com/opendevstack/ods-jenkins-shared-library/issues/222)
