@@ -8,11 +8,11 @@ I'm back again with the 8th edition of the ODS bulletin! Let's dive right in.
 
 _Central "ODS" namespace and public Provisioning App image_
 
-TODO
+Up until 2.x, the shared resources (Jenkins images, SonarQube, Nexus) have been located in a central "cd" namespace. The provisioning app was setup like a typical ODS component in a prov-cd/prov-dev/prov-test setup. This was rather tedious to install for someone who just wanted to consume the provisioning app service (like SonarQube) instead of developing on it. Version 3.x will make this dramatically easier. First, the previously named "cd" namespace is being renamed to "ods" to make its purpose clearer - it is the central OpenDevStack namespace (https://github.com/opendevstack/ods-core/issues/493). Secondly, the provisioning app will be deployed into it, without the need to build it yourself. Instead, you can simply pull an image from the Docker Hub (https://hub.docker.com/r/opendevstackorg/ods-provisioning-app) which is pushed there automatically from Github Actions (https://github.com/opendevstack/ods-provisioning-app/pull/419).
 
 _MRO merged into general shared library_
 
-TODO
+For some time we had two Jenkins shared libraries: one to build components, and one to orchestrate building, testing, deploying and creating documents of multiple repositories (MRO). Both libraries had many touch points and shared similar approaches - but duplicated quite some code because they were in separate repos. https://github.com/opendevstack/ods-jenkins-shared-library/pull/271 merged the MRO repo into the shared lib, making it easier to maintain in the future. If you're unsure what exactly the shared library offers now, have a look at the improved documentation at https://www.opendevstack.org/ods-documentation/opendevstack/3.x/jenkins-shared-library/index.html.
 
 _SonarQube and Nexus setup automation_
 
