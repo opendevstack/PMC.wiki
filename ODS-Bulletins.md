@@ -1,3 +1,33 @@
+## Issue #8 (2020-05-06)
+
+Hello,
+
+I'm back again with the 8th edition of the ODS bulletin! Let's dive right in.
+
+**What happened lately?**
+
+_Central "ODS" namespace and public Provisioning App image_
+
+TODO
+
+_MRO merged into general shared library_
+
+TODO
+
+_SonarQube and Nexus setup automation_
+
+TODO
+
+
+**Noteworthy issues and pull requests**
+
+- TODO
+- TODO
+- TODO
+
+And that's a wrap!
+
+
 ## Issue #7 (2020-04-22)
 
 Hello,
