@@ -16,14 +16,14 @@ TODO
 
 _SonarQube and Nexus setup automation_
 
-TODO
+In our quest to automate as much as possible of the setup and upgrade, we have added configuration of SonarQube (https://github.com/opendevstack/ods-core/pull/494) and Nexus (https://github.com/opendevstack/ods-core/pull/508) to the Makefile targets. So instead of having to e.g. enforce user authentication for SonarQube manually after running "make install-sonarqube", that is now done automatically. Further, this configuration is tested automatically via Github Actions - even for different SonarQube versions (https://github.com/opendevstack/ods-core/pull/500). Note that for now, Nexus configuration is limited to the initial installation.
 
 
 **Noteworthy issues and pull requests**
 
-- TODO
-- TODO
-- TODO
+- Ever wanted to have an overview of ODS versioning, past versions, and upcoming versions on one page? https://github.com/opendevstack/ods-core/issues/511 adds that to the documentation, see https://www.opendevstack.org/ods-documentation/opendevstack/3.x/getting-started/index.html#_versioning.
+- Up until now, the Groovy source code of the Jenkins Shared library has been a little wild-west, https://github.com/opendevstack/ods-jenkins-shared-library/pull/290 ends this with enforced CodeNarc rules. Along the same lines https://github.com/opendevstack/ods-core/pull/540 adds some checks for shell scripts!
+- A long standing bug with successful builds not overwriting failed builds in Bitbucket got fixed in https://github.com/opendevstack/ods-jenkins-shared-library/pull/302.
 
 And that's a wrap!
 
