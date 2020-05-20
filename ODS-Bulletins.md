@@ -1,3 +1,30 @@
+## Issue #9 (2020-05-20)
+
+Hello,
+
+another Wednesday, another edition of the ODS bulletin!
+
+**What happened lately?**
+
+_Automated Deployment of OpenShift Templates via Tailor_
+
+For a long time, the Jenkins Pipeline made use of existing OpenShift resources, and just created a new image / a new deployment from them. However, this gets you only so far: when you want to make a change to a DeploymentConfig setting (e.g. add a new environment variable), you had to do this manually in the OpenShift web console, and in every namespace. Good news: in ODS 3.0, you may also control your resources as OpenShift Templates in your repository, and have them deployed automatically with the pipeline. See the documentation at https://www.opendevstack.org/ods-documentation/opendevstack/3.x/jenkins-shared-library/component-pipeline.html#_deploying_openshift_resources_from_source_code.
+
+_Further Central Namespace Improvements
+
+As mentioned in the last bulletin, OpenDevstack will be located in one central namespace called "ods" instead of needing 3 namespaces "cd", "prov-cd" and "prov-test". Further, the provisioning app and doc gen images are now prebuilt on Docker Hub, which makes setup a lot easier. Along with those changes, we also worked to make things a bit more flexible, and now the central namespace can be configured (allowing to potentially have multiple instances of ODS running next to each other), as well as the "opendevstack" project on Bitbucket so that different sources can be referenced.
+
+**Noteworthy issues and pull requests**
+
+- Yarn support has been fixed in the agent images (and general NPM config has been improved!) in https://github.com/opendevstack/ods-quickstarters/issues/275
+- Previously, the Jenkins agent base image had two different Dockerfiles, one for CentOS and one for RedHat base images. This wasn't actually needed and therefore simplified in https://github.com/opendevstack/ods-core/pull/544
+- The Ionic quickstarter has been updated to version 5! See https://github.com/opendevstack/ods-quickstarters/pull/282
+- The orchestration could be a lot faster if it wouldn't rebuild commits that haven't changed ... and that is coming in https://github.com/opendevstack/ods-jenkins-shared-library/pull/339!
+- Checkout https://github.com/opendevstack/ods-provisioning-app/pull/437, which enables SSO support and improves authorisation to the provisioning app API
+
+See you next time!
+
+
 ## Issue #8 (2020-05-06)
 
 Hello,
