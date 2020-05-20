@@ -19,7 +19,7 @@ As mentioned in the last bulletin, OpenDevstack will be located in one central n
 - Yarn support has been fixed in the agent images (and general NPM config has been improved!) in https://github.com/opendevstack/ods-quickstarters/issues/275
 - Previously, the Jenkins agent base image had two different Dockerfiles, one for CentOS and one for RedHat base images. This wasn't actually needed and therefore simplified in https://github.com/opendevstack/ods-core/pull/544
 - The Ionic quickstarter has been updated to version 5! See https://github.com/opendevstack/ods-quickstarters/pull/282
-- The orchestration could be a lot faster if it wouldn't rebuild commits that haven't changed ... and that is coming in https://github.com/opendevstack/ods-jenkins-shared-library/pull/339!
+- The orchestration pipeline could be a lot faster if it wouldn't rebuild commits that haven't changed ... and that is coming in https://github.com/opendevstack/ods-jenkins-shared-library/pull/339!
 - Checkout https://github.com/opendevstack/ods-provisioning-app/pull/437, which enables SSO support and improves authorisation to the provisioning app API
 
 See you next time!
