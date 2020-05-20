@@ -34,7 +34,6 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
 
-* be-typescript-express
 * fe-react
 * fe-vue
 
