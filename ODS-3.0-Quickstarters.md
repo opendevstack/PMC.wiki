@@ -29,10 +29,10 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 * fe-ionic: @rianet, @bljubisic
 * release-manager: @metmajer
 * docker-plain: does not need a specific owner
+* be-typescript-express: @sino92
 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
 
-* be-typescript-express
 * ds-rshiny
 * fe-react
 * fe-vue
