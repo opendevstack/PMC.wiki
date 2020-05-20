@@ -24,6 +24,7 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 * be-scala-play: @oalyman
 * ds-jupyter-notebook: @hugowschneider @gerardcl
 * ds-ml-service: @sklingel @hugowschneider @gerardcl
+* ds-rshiny: @gerardcl
 * e2e-cypress: @herrkoch
 * fe-angular: @cschweikert
 * fe-ionic: @rianet, @bljubisic
@@ -33,7 +34,7 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
 
-* ds-rshiny
+* be-typescript-express
 * fe-react
 * fe-vue
 
