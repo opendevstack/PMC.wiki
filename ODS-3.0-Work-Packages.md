@@ -20,11 +20,6 @@ Write automated tests for all images (Jenkins master/slave/webhook-proxy, SonarQ
 
 Users should not need to enter their password in the prov-app, but rather authenticate via OpenID Connect. Further, the prov-app should use a technical user to communicate with other services such as Jira, Bitbucket, etc. if possible
 
-### Gateway quickstarter
-**Owner(s):** @gerardcl / **Size:** M / **Benefit:** Plug-and-play gateway quickstarter / **Ticket(s):** [#56](https://github.com/opendevstack/ods-quickstarters/issues/56) / **Status:** In progress
-
-Investigate multiple options (e.g. Kong, Gloo, Nginx, ...) and provide one good default.
-
 ### Provide prebuilt images of provisioning app and documentation generation service
 **Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419) / **Status:** in progress
 
@@ -110,6 +105,11 @@ Should probably be E2E tests mostly, ideally all the way from provisioning throu
 
 We will focus to get (1) done for now as that already provides huge value.
 
+### Gateway quickstarter
+**Owner(s):** @gerardcl / **Size:** M / **Benefit:** Plug-and-play gateway quickstarter / **Ticket(s):** [#56](https://github.com/opendevstack/ods-quickstarters/issues/56)
+
+- Solution provided is based on nginx/openResty + Lua, which was already used within ODS users: [be-gateway-nginx](https://www.opendevstack.org/ods-documentation/opendevstack/3.x/quickstarters/be-gateway-nginx.html)
+- More gateways could be added by following agreed naming convention: be-gateway-_tech_
 
 # Suggested Work Packages which did NOT find owners yet
 
