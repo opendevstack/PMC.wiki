@@ -36,7 +36,6 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
 
-* fe-react
 * fe-vue
 
 These will be moved to the `extra-quickstarters` repository if no owner updates them for 3.0.
