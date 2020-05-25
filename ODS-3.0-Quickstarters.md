@@ -16,7 +16,6 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 
 # Owners for 3.0 cycle
 
-* airflow-cluster: @hugowschneider @gerardcl
 * be-gateway-nginx: @gerardcl
 * be-golang-plain: @michaelsauter, @henrjk
 * be-java-springboot: @stitakis
@@ -37,5 +36,7 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
 
 * fe-vue
+* airflow-cluster
+
 
 These will be moved to the `extra-quickstarters` repository if no owner updates them for 3.0.
