@@ -28,10 +28,10 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 * e2e-cypress: @herrkoch
 * fe-angular: @cschweikert
 * fe-ionic: @rianet, @bljubisic
+* fe-react: @m-apsolon
 * release-manager: @metmajer
 * docker-plain: does not need a specific owner
 * be-typescript-express: @sino92
-* fe-react: @m-apsolon
 
 
 # Quickstarters WITHOUT owner so far for 3.0 cycle
