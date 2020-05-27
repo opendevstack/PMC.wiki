@@ -10,11 +10,6 @@ Table of Contents:
 
 # Work Packages with owners
 
-### Testing Image Build
-**Owner(s):** @henrjk / **Size:** S / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ? / **Status:** in progress
-
-Write automated tests for all images (Jenkins master/slave/webhook-proxy, SonarQube). Ideally for CentOS and RHEL. Run e.g. in Travis or Github Actions.
-
 ### Refactor provisioning app authentication
 **Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s):** ? / **Status:** In progress
 
@@ -42,18 +37,23 @@ E2E Tests will assure that the ODS installation is done properly and is fully fu
 
 # Completed Work Packages
 
+### Testing Image Build
+**Owner(s):** @henrjk, @oalyman, @michaelsauter / **Size:** M / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ?
+
+Write automated tests for all images (Jenkins master/slave/webhook-proxy, SonarQube). Ideally for CentOS and RHEL. Run e.g. in Travis or Github Actions.
+
 ### Tailor deploy in component pipeline
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96) / **Status:** upcoming
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Aligned with MRO, allow infrastructure-as-code / **Ticket(s):** [#96](https://github.com/opendevstack/ods-jenkins-shared-library/issues/96)
 
 Allow to build multiple deployments / one deployment with multiple containers from one repository.
 
 ### Provide prebuilt images of provisioning app and documentation generation service
-**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419) / **Status:** in progress
+**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** [#419](https://github.com/opendevstack/ods-provisioning-app/pull/419)
 
 Allows user to consume them without building. Done already for prov-app. Investigate if possible for other things like Jenkins master/slave.
 
 ### Move provisioning app to central CD namespace
-**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ? / **Status:** In progress
+**Owner(s):** @oalyman / **Size:** M / **Benefit:** Simplify ODS installation / **Ticket(s):** ?
 
 Most ODS users do not develop on the provisioning app, therefore ODS should ship with just one provisioning app, located in the central CD namespace by default. That would also mean we have one running Jenkins in the central CD namespace which will make it easier to build custom images (such as docgen) easily. Users who also want to develop the provisioning app should be provided an alternative way to still develop on the prov app. This change requires a modification of the shared library as well to allow deployment into the `cd` namespace. We should also think about using this opportunity to rename the central namespace from `cd` to `ods`.
 
