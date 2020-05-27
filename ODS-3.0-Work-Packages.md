@@ -20,23 +20,21 @@ Write automated tests for all images (Jenkins master/slave/webhook-proxy, SonarQ
 
 Users should not need to enter their password in the prov-app, but rather authenticate via OpenID Connect. Further, the prov-app should use a technical user to communicate with other services such as Jira, Bitbucket, etc. if possible
 
-
-
 ### Refactoring of provisioning app frontend
 **Owner(s):** @netzartist / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ? / **Status:** in progress
 
 Revamp both look&feel and code.
 
 ### Separate quickstarter config in prov-app from application properties
-**Owner(s):** @stitakis / **Size:** M / **Benefit:** Easier installation and use of own quickstarters / **Ticket(s):** [#363](https://github.com/opendevstack/ods-provisioning-app/issues/363) / **Status:** upcoming
+**Owner(s):** @stitakis / **Size:** M / **Benefit:** Easier installation and use of own quickstarters / **Ticket(s):** [#363](https://github.com/opendevstack/ods-provisioning-app/issues/363) / **Status:** in progress
 
 Quickstarters are configured in the `application.properties` ConfigMap, which makes it hard to compare the contents of this resource, and therefore makes it hard to configure your own, local, quickstarters. The configuration should be elsewhere (options are: other ConfigMap, mounted file, reading from Git repo)
 
 ### QS code coverage reporting (especially important for SQ)
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213) / **Status:** upcoming
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213) / **Status:** in progress
 
 ### ODS Dev Env and E2E Test
-**Owners(s):** @stitakis and @georgfedermann / **Size:** L / **Benefit:** High increase of consistency & developerment productivity / **Status:** upcoming / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
+**Owners(s):** @stitakis and @georgfedermann / **Size:** L / **Benefit:** High increase of consistency & developerment productivity / **Status:** in progress / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
 
 Full automated creation of a virtual machine with full installed ODS version + dependencies (Atlassian stack) 
 
