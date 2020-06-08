@@ -20,7 +20,7 @@ _Cleaning up resource constraints_
 - SonarQube will ship with a Groovy plugin (https://github.com/opendevstack/ods-core/pull/595) and a PHP plugin (https://github.com/opendevstack/ods-core/issues/536). Further, installing more plugins is easier now as the marketplace will also work behind proxies in 3.x (https://github.com/opendevstack/ods-core/issues/373)
 - All quickstarters in 3.x will come with code coverage pre-configured - meaning the tests generate code coverage, and it is reported to SonarQube. See the progress of this effort in https://github.com/opendevstack/ods-quickstarters/issues/213. Check if you have configured code coverage in your own repositories already, and if not, follow the examples in the linked pull requests to add it!
 
-See you next time!
+That's it for now - next update in two weeks time!
 
 ## Issue #9 (2020-05-20)
 
