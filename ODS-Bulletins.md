@@ -18,7 +18,7 @@ _Cleaning up resource constraints_
 
 - From time to time, people have reported that their Jenkins instance becomes unresponsive, and no new jobs can be started. The only thing that helped was removing the volume and mounting a new one. It seems that the culprit was the ".kube" directory, which is now cleaned up on every boot, allowing to fix the issue by just rebooting. See https://github.com/opendevstack/ods-core/issues/473.
 - SonarQube will ship with a Groovy plugin (https://github.com/opendevstack/ods-core/pull/595) and a PHP plugin (https://github.com/opendevstack/ods-core/issues/536). Further, installing more plugins is easier now as the marketplace will also work behind proxies in 3.x (https://github.com/opendevstack/ods-core/issues/373)
-- All quickstarters in 3.x will come with code coverage pre-configured - meaning the tests generate code coverage, and it is reported to SonarQube. See the progress of this effort in https://github.com/opendevstack/ods-quickstarters/issues/213. If you are using some of those technologies in your own applications, check if you have configured code coverage already, and if not, follow the examples in the linked pull requests to add it!
+- All quickstarters in 3.x will come with code coverage pre-configured - meaning the tests generate code coverage, and it is reported to SonarQube. See the progress of this effort in https://github.com/opendevstack/ods-quickstarters/issues/213. Check if you have configured code coverage in your own repositories already, and if not, follow the examples in the linked pull requests to add it!
 
 See you next time!
 
