@@ -10,9 +10,9 @@ _Separate Quickstarter configuration_
 
 With 2.x, we laid the foundation to configure custom quickstarters to use in the provisioning app. However, doing so was tricky when upgrading between versions. In 3.x, this will be easy as the config of the quickstarters has now been separated from the normal application configuration. For more information, see https://github.com/opendevstack/ods-provisioning-app/issues/363. There's also a new section in the rendered documentation that explains how to configure new quickstarters: https://www.opendevstack.org/ods-documentation/opendevstack/3.x/provisioning-app/configuration.html#_quickstarters.
 
-_Further Central Namespace Improvements_
+_Cleaning up resource constraints_
 
-As mentioned in the last bulletin, OpenDevstack will be located in one central namespace called "ods" instead of needing 3 namespaces "cd", "prov-cd" and "prov-test". Further, the provisioning app and doc gen images are now prebuilt on Docker Hub, which makes setup a lot easier. Along with those changes, we also worked to make things a bit more flexible, and now the central namespace can be configured (allowing to potentially have multiple instances of ODS running next to each other), as well as the "opendevstack" project on Bitbucket so that different sources can be referenced.
+2.x already set resource constraints in many places, but there were still lots of places missing. 3.x will ship with resource constraints in every place, such as for Nexus and SonarQube (https://github.com/opendevstack/ods-core/pull/596), for webhook proxies (https://github.com/opendevstack/ods-core/pull/603), for the provisioning app (https://github.com/opendevstack/ods-provisioning-app/pull/397) and also for Jenkins agent build configs (https://github.com/opendevstack/ods-quickstarters/pull/297). Maybe you want to go through your own DeploymentConfig and BuildConfig resources to check if you have specified resource constraints for all of them?
 
 **Noteworthy issues and pull requests**
 
