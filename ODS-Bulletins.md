@@ -1,3 +1,27 @@
+## Issue #10 (2020-06-08)
+
+Hello,
+
+welcome to the 10th edition of the ODS bulletin!
+
+**What happened lately?**
+
+_Separate Quickstarter configuration_
+
+With 2.x, we laid the foundation to configure custom quickstarters to use in the provisioning app. However, doing so was tricky when upgrading between versions. In 3.x, this will be easy as the config of the quickstarters has now been separated from the normal application configuration. For more information, see https://github.com/opendevstack/ods-provisioning-app/issues/363. There's also a new section in the rendered documentation that explains how to configure new quickstarters: https://www.opendevstack.org/ods-documentation/opendevstack/3.x/provisioning-app/configuration.html#_quickstarters.
+
+_Further Central Namespace Improvements_
+
+As mentioned in the last bulletin, OpenDevstack will be located in one central namespace called "ods" instead of needing 3 namespaces "cd", "prov-cd" and "prov-test". Further, the provisioning app and doc gen images are now prebuilt on Docker Hub, which makes setup a lot easier. Along with those changes, we also worked to make things a bit more flexible, and now the central namespace can be configured (allowing to potentially have multiple instances of ODS running next to each other), as well as the "opendevstack" project on Bitbucket so that different sources can be referenced.
+
+**Noteworthy issues and pull requests**
+
+- From time to time, people have reported that their Jenkins instance becomes unresponsive, and no new jobs can be started. The only thing that helped was removing the volume and mounting a new one. It seems that the culprit was the ".kube" directory, which is now cleaned up on every boot, allowing to fix the issue by just rebooting. See https://github.com/opendevstack/ods-core/issues/473.
+- SonarQube will ship with a Groovy plugin (https://github.com/opendevstack/ods-core/pull/595) and a PHP plugin (https://github.com/opendevstack/ods-core/issues/536). Further, installing more plugins is easier now as the marketplace will also work behind proxies in 3.0 (https://github.com/opendevstack/ods-core/issues/373)
+- All quickstarters in 3.0 will come with code coverage pre-configured - meaning the tests generate code coverage, and it is reported to SonarQube. See the progress of this effort in https://github.com/opendevstack/ods-quickstarters/issues/213. If you are using some of those technologies in your own applications, check if you have configured code coverage already, and if not, follow the examples in the linked pull requests to add it!
+
+See you next time!
+
 ## Issue #9 (2020-05-20)
 
 Hello,
