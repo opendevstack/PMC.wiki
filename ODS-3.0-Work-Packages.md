@@ -1,4 +1,4 @@
-Release timeline: Early June 2020.
+Release timeline: Early July 2020.
 
 Table of Contents:
 
