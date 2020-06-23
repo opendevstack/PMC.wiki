@@ -10,32 +10,32 @@ Table of Contents:
 
 # Work Packages with owners
 
-### Refactor provisioning app authentication
-**Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s): [#424](https://github.com/opendevstack/ods-provisioning-app/issues/424), [#375](https://github.com/opendevstack/ods-provisioning-app/issues/375),[#376](https://github.com/opendevstack/ods-provisioning-app/issues/376), [#365](https://github.com/opendevstack/ods-provisioning-app/issues/365), [#444](https://github.com/opendevstack/ods-provisioning-app/issues/444)  / **Status:** Done
-
-Users should not need to enter their password in the prov-app, but rather authenticate via OpenID Connect. Further, the prov-app should use a technical user to communicate with other services such as Jira, Bitbucket, etc. if possible
-
 ### Refactoring of provisioning app frontend
 **Owner(s):** @netzartist, @stitakis / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ? / **Status:** in progress
 
 Revamp both look&feel and code.
+
+### ODS Dev Env and E2E Test
+**Owners(s):** @georgfedermann and @stitakis / **Size:** XL / **Benefit:** High increase of consistency & developerment productivity / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests / **Status**: in-progress
+
+Full automated creation of a virtual machine with full installed ODS version + dependencies (Atlassian stack) 
+
+E2E Tests will assure that the ODS installation is done properly and is fully functional
+
+# Completed Work Packages
 
 ### Separate quickstarter config in prov-app from application properties
 **Owner(s):** @stitakis / **Size:** M / **Benefit:** Easier installation and use of own quickstarters / **Ticket(s):** [#363](https://github.com/opendevstack/ods-provisioning-app/issues/363) / **Status:** Done
 
 Quickstarters are configured in the `application.properties` ConfigMap, which makes it hard to compare the contents of this resource, and therefore makes it hard to configure your own, local, quickstarters. The configuration should be elsewhere (options are: other ConfigMap, mounted file, reading from Git repo)
 
-# Completed Work Packages
+### Refactor provisioning app authentication
+**Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s): [#424](https://github.com/opendevstack/ods-provisioning-app/issues/424), [#375](https://github.com/opendevstack/ods-provisioning-app/issues/375),[#376](https://github.com/opendevstack/ods-provisioning-app/issues/376), [#365](https://github.com/opendevstack/ods-provisioning-app/issues/365), [#444](https://github.com/opendevstack/ods-provisioning-app/issues/444)  / **Status:** Done
+
+Users should not need to enter their password in the prov-app, but rather authenticate via OpenID Connect. Further, the prov-app should use a technical user to communicate with other services such as Jira, Bitbucket, etc. if possible
 
 ### QS code coverage reporting (especially important for SQ)
 **Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213)
-
-### ODS Dev Env and E2E Test
-**Owners(s):** @georgfedermann and @stitakis / **Size:** XL / **Benefit:** High increase of consistency & developerment productivity / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
-
-Full automated creation of a virtual machine with full installed ODS version + dependencies (Atlassian stack) 
-
-E2E Tests will assure that the ODS installation is done properly and is fully functional
 
 ### Testing Image Build
 **Owner(s):** @henrjk, @oalyman, @michaelsauter / **Size:** M / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ?
