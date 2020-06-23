@@ -32,9 +32,10 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 * be-typescript-express: @sino92
 
 
-# Quickstarters WITHOUT owner so far for 3.0 cycle
+# Quickstarters WITHOUT owner for 3.0 cycle
 
-* fe-react:
+* be-scala-akke
+* fe-react
 * fe-vue
 * airflow-cluster
 
