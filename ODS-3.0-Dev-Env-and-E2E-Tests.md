@@ -24,7 +24,7 @@ Status: not started
 
 Status: done
 
-**E2E Test** 
+*E2E Test* 
 - E2E Tests project creation and components (quickstarters) using ProvApp that capture screenshots and generate E2E Test document
 
 Status: in-progress
