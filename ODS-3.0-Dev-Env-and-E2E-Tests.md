@@ -25,7 +25,7 @@ Status: not started
 Status: done
 
 *E2E Test* 
-- E2E Tests project creation and components (quickstarters) using ProvApp that capture screenshots and generate E2E Test document
+- [#644](https://github.com/opendevstack/ods-core/issues/644) E2E Tests project creation and components (quickstarters) using ProvApp that capture screenshots and generate E2E Test document
 
 Status: in-progress
 
