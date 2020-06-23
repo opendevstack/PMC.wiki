@@ -10,22 +10,22 @@
 - [#288](https://github.com/opendevstack/ods-core/issues/288) Automated scripted installation of Nexus in ODS image
 - E2E Test of quickstarters pipelines (create component, build components) without ProvApp calling webhook proxy
 
-**Status:** Done
+Status: Done
 
 *CI Environment*
 - Scripted creation of VM Ware image (to considers alternatively VirtualBox, AMI, Vagrant, etc...)
 - Setup minimal CI infrastructure (in AWS) that integrates with github (polling strategy), creates VM images of ODS Dev Env and publish to S3.
 
-**Status:**: not started
+Status: not started
 
 *Full installation*
-- Automated scripted installation of Atlassian stack (docker images bitbucket, jira, confluence and crowd) in ODS image (resolve licenses installation)
-- Automate ProvApp configuration in ODS Dev Env
+- [#549](https://github.com/opendevstack/ods-core/issues/549) Automated scripted installation of Atlassian stack (docker images bitbucket, jira, confluence and crowd) in ODS image (resolve licenses installation)
+- [#549](https://github.com/opendevstack/ods-core/issues/549) Automate ProvApp configuration in ODS Dev Env
 
-**Status:**: done
+Status: done
 
-** E2E Test** 
+**E2E Test** 
 - E2E Tests project creation and components (quickstarters) using ProvApp that capture screenshots and generate E2E Test document
 
-**Status:**: in-progress
+Status: in-progress
 
