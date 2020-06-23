@@ -25,17 +25,17 @@ Revamp both look&feel and code.
 
 Quickstarters are configured in the `application.properties` ConfigMap, which makes it hard to compare the contents of this resource, and therefore makes it hard to configure your own, local, quickstarters. The configuration should be elsewhere (options are: other ConfigMap, mounted file, reading from Git repo)
 
+# Completed Work Packages
+
 ### QS code coverage reporting (especially important for SQ)
-**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213) / **Status:** in progress
+**Owner(s):** @michaelsauter / **Size:** M / **Benefit:** Consistency / **Ticket(s):** [#213](https://github.com/opendevstack/ods-quickstarters/issues/213)
 
 ### ODS Dev Env and E2E Test
-**Owners(s):** @georgfedermann and @stitakis / **Size:** XL / **Benefit:** High increase of consistency & developerment productivity / **Status:** in-progress / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
+**Owners(s):** @georgfedermann and @stitakis / **Size:** XL / **Benefit:** High increase of consistency & developerment productivity / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests
 
 Full automated creation of a virtual machine with full installed ODS version + dependencies (Atlassian stack) 
 
 E2E Tests will assure that the ODS installation is done properly and is fully functional
-
-# Completed Work Packages
 
 ### Testing Image Build
 **Owner(s):** @henrjk, @oalyman, @michaelsauter / **Size:** M / **Benefit:** Reliable images, more confidence in changes / **Ticket(s):** ?
