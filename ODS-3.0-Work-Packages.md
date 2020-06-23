@@ -11,7 +11,7 @@ Table of Contents:
 # Work Packages with owners
 
 ### Refactor provisioning app authentication
-**Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s):** ? / **Status:** In progress
+**Owner(s):** @oalyman, @stitakis / **Size:** L / **Benefit:** Better security / **Ticket(s): [#424](https://github.com/opendevstack/ods-provisioning-app/issues/424), [#375](https://github.com/opendevstack/ods-provisioning-app/issues/375),[#376](https://github.com/opendevstack/ods-provisioning-app/issues/376), [#365](https://github.com/opendevstack/ods-provisioning-app/issues/365), [#444](https://github.com/opendevstack/ods-provisioning-app/issues/444)  / **Status:** Done
 
 Users should not need to enter their password in the prov-app, but rather authenticate via OpenID Connect. Further, the prov-app should use a technical user to communicate with other services such as Jira, Bitbucket, etc. if possible
 
