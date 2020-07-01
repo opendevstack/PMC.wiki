@@ -18,7 +18,7 @@ The official quickstarters are a crucial part of ODS and many have been updated 
 
 - All Jenkins slave images have been renamed to Jenkins agent images, which is also the name officially used by the Jenkins project itself now. See https://github.com/opendevstack/ods-core/issues/633.
 - With https://github.com/opendevstack/ods-core/pull/660, now also Jenkins and Nexus are configured correctly in environments behind a proxy (e.g. to download plugins). For SonarQube, that was already the case since https://github.com/opendevstack/ods-core/pull/570.
-- Tailor has been updated to 1.1.3 (https://github.com/opendevstack/tailor/blob/master/CHANGELOG.md#113---2020-07-01), which a few bug fixes (around resource re-creation) and new features (selectively applying changes)
+- Tailor has been updated to 1.1.3 (https://github.com/opendevstack/tailor/blob/master/CHANGELOG.md#113---2020-07-01), which brings a few bug fixes (around resource re-creation) and new features (selectively applying changes) since the recent 1.0.0 release.
 
 
 That's it for today - see you again in two weeks!
