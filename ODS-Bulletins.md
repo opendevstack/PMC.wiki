@@ -1,3 +1,28 @@
+## Issue #11 (2020-07-01)
+
+Hello,
+
+welcome to the 11th edition of the ODS bulletin! We are getting much closer to a ODS 3.0 release with only 10 open issues on GitHub!
+
+**What happened lately?**
+
+_Bringing deployment events into the Jenkins log_
+
+If a deployment fails, the problem can usually be found in either the replication controller events or the pod events. However, those are a bit hidden in the OpenShift interface. In the next version of ODS, those events will be displayed in the Jenkins log, so you can see right away way the pipeline / deployment failed. For more details and an example, head over to https://github.com/opendevstack/ods-jenkins-shared-library/pull/385.
+
+_Polishing quickstarters_
+
+The official quickstarters are a crucial part of ODS and many have been updated for the next release, making the out-of-the-box experience much better. For example, recently the Node/TypeScript/Express quickstarter was updated to avoid using an outdated generator (https://github.com/opendevstack/ods-quickstarters/pull/326) and the Scala quickstarter agent image was updated to the latest versions and a simpler setup (https://github.com/opendevstack/ods-quickstarters/pull/335/files).
+
+**Noteworthy issues and pull requests**
+
+- All Jenkins slave images have been renamed to Jenkins agent images, which is also the name officially used by the Jenkins project itself now. See https://github.com/opendevstack/ods-core/issues/633.
+- With https://github.com/opendevstack/ods-core/pull/660, now also Jenkins and Nexus are configured correctly in environments behind a proxy (e.g. to download plugins). For SonarQube, that was already the case since https://github.com/opendevstack/ods-core/pull/570.
+- Tailor has been updated to 1.1.3 (https://github.com/opendevstack/tailor/blob/master/CHANGELOG.md#113---2020-07-01), which a few bug fixes (around resource re-creation) and new features (selectively applying changes)
+
+
+That's it for today - see you again in two weeks!
+
 ## Issue #10 (2020-06-08)
 
 Hello,
