@@ -10,10 +10,10 @@ Table of Contents:
 
 # Work Packages with owners
 
-### Refactoring of provisioning app frontend
-**Owner(s):** @netzartist, @stitakis / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s): [#518](https://github.com/opendevstack/ods-provisioning-app/issues/518) / **Status:** in progress
+### Provide modern SPA user interface
+**Owner(s):** @netzartist, @stitakis / **Size:** L / **Benefit:** Improve overall user experience + better maintainability through modern tech stack / **Ticket(s): [#518](https://github.com/opendevstack/ods-provisioning-app/issues/518) / **Status:** in progress
 
-Revamp both look&feel and code.
+Revamp both look & feel (using modern usability best practices) and code (using Angular v9, Typescript + modern CSS implementations).
 
 ### ODS Dev Env and E2E Test
 **Owners(s):** @georgfedermann and @stitakis / **Size:** XL / **Benefit:** High increase of consistency & developerment productivity / **Details:** https://github.com/opendevstack/PMC/wiki/ODS-3.0-Dev-Env-and-E2E-Tests / **Status**: in-progress
