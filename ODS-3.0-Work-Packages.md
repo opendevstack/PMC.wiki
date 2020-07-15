@@ -11,7 +11,7 @@ Table of Contents:
 # Work Packages with owners
 
 ### Refactoring of provisioning app frontend
-**Owner(s):** @netzartist, @stitakis / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s):** ? / **Status:** in progress
+**Owner(s):** @netzartist, @stitakis / **Size:** L / **Benefit:** More modern, easier to maintain / **Ticket(s): [#518](https://github.com/opendevstack/ods-provisioning-app/issues/518) / **Status:** in progress
 
 Revamp both look&feel and code.
 
