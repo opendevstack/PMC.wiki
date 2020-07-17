@@ -1,3 +1,32 @@
+## Issue #12 (2020-07-17)
+
+Hello,
+
+welcome to the 12th edition of the ODS bulletin! ODS 3.0 is nearing its release end of this month with lots of exciting new features and stability improvements!
+
+**What happened lately?**
+
+_Avoiding to rebuild a container image for the same Git commit_
+
+ODS 2 and earlier would build a new container image in every pipeline run - even if there was already an image for the Git commit being built in the same OpenShift project (or another OpenShift project, e.g. if the image existed in `*-dev` and the pipeline would deploy to `*-test`). https://github.com/opendevstack/ods-jenkins-shared-library/pull/400 adds a new feature for ODS 3, so that images in the same or other projects can be reused. For more details how that works exactly and how you can use it in your pipelines once ODS 3 is installed in your cluster, see https://www.opendevstack.org/ods-documentation/opendevstack/3.x/jenkins-shared-library/component-pipeline.html#_odscomponentstageimportopenshiftimageorelse.
+
+_New Provisioning App interface_
+
+There has been a lot of work on a new user interface for the provisioning app! See a screenshot and the rationale behind the change in https://github.com/opendevstack/ods-provisioning-app/issues/518. For ODS 3.0, the new UI will be hidden behind a feature flag, but rolled out as the default in a future release.
+
+_Quickstarter Testing Framework_
+
+To ensure that the provisioning of a quickstarter, and the build of the resulting component works reliably, a new "test framework" has been established in https://github.com/opendevstack/ods-quickstarters/pull/357. It allows to define for each quickstarter which Jenkins stages have to run for both provisioning and building, and then checks if those have been executed when the tests run. A great improvement towards more stability and automated tests! This can be extended in the future to include even more checks (such as generated source code etc.)
+
+**Noteworthy issues and pull requests**
+
+- https://github.com/opendevstack/ods-core/pull/701 fixes several issues around plugin management in the Jenkins master image. ODS 3.0 will ship with the latest Jenkins image provided by RedHat, as well as up-to-date plugins as much as possible!
+- The Ionic quickstarter has seen some updates in https://github.com/opendevstack/ods-quickstarters/pull/386
+- There is an ongoing discussion in https://github.com/opendevstack/ods-quickstarters/issues/20 how quickstarters could be parameterised from the provisioning app
+
+
+And that's a wrap - next update once ODS 3.0 is released!
+
 ## Issue #11 (2020-07-01)
 
 Hello,
