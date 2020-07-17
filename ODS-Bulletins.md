@@ -25,7 +25,7 @@ To ensure that the provisioning of a quickstarter, and the build of the resultin
 - There is an ongoing discussion in https://github.com/opendevstack/ods-quickstarters/issues/20 how quickstarters could be parameterised from the provisioning app
 
 
-And that's a wrap - next update once ODS 3.0 is released!
+And that's a wrap - next update once ODS 3.0 is released :)
 
 ## Issue #11 (2020-07-01)
 
