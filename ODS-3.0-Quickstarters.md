@@ -16,28 +16,4 @@ Having no owner for a quickstarter means that this quickstarter is not suitable 
 
 # Owners for 3.0 cycle
 
-* be-gateway-nginx: @gerardcl
-* be-golang-plain: @michaelsauter, @henrjk
-* be-java-springboot: @stitakis
-* be-python-flask: @buegelbeatz, @henrjk
-* be-scala-play: @oalyman
-* ds-jupyter-notebook: @hugowschneider @gerardcl
-* ds-ml-service: @sklingel @hugowschneider @gerardcl
-* ds-rshiny: @gerardcl
-* e2e-cypress: @herrkoch
-* fe-angular: @cschweikert
-* fe-ionic: @rianet, @bljubisic
-* release-manager: @metmajer
-* docker-plain: does not need a specific owner
-* be-typescript-express: @sino92
-
-
-# Quickstarters WITHOUT owner for 3.0 cycle
-
-* be-scala-akke
-* fe-react
-* fe-vue
-* airflow-cluster
-
-
-These will be moved to the `extra-quickstarters` repository if no owner updates them for 3.0.
+See https://github.com/opendevstack/ods-quickstarters/blob/master/CODEOWNERS.
