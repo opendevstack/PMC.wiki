@@ -2,7 +2,7 @@
 
 Hello,
 
-welcome to no. 13 of the ODS bulletin! This time we can celebrate the release of ODS 3.0.0!
+welcome to no. 13 of the ODS bulletin! This time we can celebrate the release of ODS 3!
 
 **What happened lately?**
 
