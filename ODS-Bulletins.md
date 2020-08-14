@@ -1,3 +1,23 @@
+## Issue #13 (2020-08-14)
+
+Hello,
+
+welcome to no. 13 of the ODS bulletin! This time we can celebrate the release of ODS 3.0.0!
+
+**What happened lately?**
+
+_ODS 3.0.0 released_
+
+Finally, we tagged v3.0.0 of OpenDevStack! I want to use this opportunity to thank everyone who contributed to it - be it questions, feedback, documentation, coordination, code, reviews, comments, ... ODS 3 is a great release with improvements in so many areas over ODS 2 that it is quite hard to summarise everything that is new :) For the major new features, see https://www.opendevstack.org/blog/2020/08/13/announcing-ods-version-3.0. As we also worked a lot on the documentation, check out https://www.opendevstack.org/ods-documentation/opendevstack/3.x/getting-started/index.html to find out more about some of the smaller changes. A very detailed changelog is available in every repository, for example https://github.com/opendevstack/ods-core/blob/master/CHANGELOG.md.
+
+**Noteworthy issues and pull requests**
+
+- https://github.com/opendevstack/ods-core/pull/759 introduces a BuildConfig/ImageStream for Nexus, aligning the Nexus setup with that of SonarQube and others. We know always use an external base image and "wrap" it with some customisation such as proxy support and custom CA handling.
+- We discuss if we need / want environments where we only build (but not deploy) in https://github.com/opendevstack/ods-jenkins-shared-library/issues/410
+
+That's it for today! I'm going to adjust the frequency of the bulletin from theory to reality, so expect the next update in about 3 weeks :)
+
+
 ## Issue #12 (2020-07-17)
 
 Hello,
