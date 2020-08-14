@@ -12,8 +12,8 @@ Finally, we tagged v3.0.0 of OpenDevStack! I want to use this opportunity to tha
 
 **Noteworthy issues and pull requests**
 
-- https://github.com/opendevstack/ods-core/pull/759 introduces a BuildConfig/ImageStream for Nexus, aligning the Nexus setup with that of SonarQube and others. We know always use an external base image and "wrap" it with some customisation such as proxy support and custom CA handling.
-- We discuss if we need / want environments where we only build (but not deploy) in https://github.com/opendevstack/ods-jenkins-shared-library/issues/410
+- https://github.com/opendevstack/ods-core/pull/759 introduces a BuildConfig/ImageStream for Nexus, aligning the Nexus setup with that of SonarQube and others. We now always "wrap" external images with some customisation such as proxy support and custom CA handling.
+- We discuss if we need / want environments where we only build (but not deploy) in https://github.com/opendevstack/ods-jenkins-shared-library/issues/410.
 
 That's it for today! I'm going to adjust the frequency of the bulletin from theory to reality, so expect the next update in about 3 weeks :)
 
