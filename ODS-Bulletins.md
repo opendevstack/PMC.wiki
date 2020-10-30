@@ -1,3 +1,12 @@
+## Next issue
+
+https://github.com/opendevstack/ods-core/pull/831
+
+OpenShift 4 compatibility work
+
+Bitbucket PR functionality
+
+
 ## Issue #13 (2020-08-14)
 
 Hello,
